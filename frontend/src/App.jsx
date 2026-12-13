@@ -162,7 +162,7 @@ export default function App() {
                           ? 'bg-teal-500/10 border-teal-500/30 text-teal-200'
                           : active
                           ? 'bg-brand-indigo/15 border-brand-indigo/40 text-white'
-                          : 'bg-navy-900/40 border-slate-800 text-slate-500'
+                          : 'bg-navy-900/40 border-slate-800 text-slate-400'
                       }`}
                     >
                       {done ? (
@@ -196,7 +196,7 @@ export default function App() {
         )}
       </main>
 
-      <footer className="border-t border-slate-800/80 py-5 text-center text-xs sm:text-sm text-slate-500">
+      <footer className="border-t border-slate-800/80 py-5 text-center text-xs sm:text-sm text-slate-400">
         OfferLens • Job & Internship Offer Verification
       </footer>
     </div>
