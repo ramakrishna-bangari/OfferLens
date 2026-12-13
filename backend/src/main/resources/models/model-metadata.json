@@ -1,0 +1,86 @@
+{
+  "modelVersion": "offerlens-tfidf-lr-v3-kaggle",
+  "algorithm": "TF-IDF (1,2-gram, 5000 features) + Balanced LogisticRegression",
+  "kaggleDeduplicatedRows": 15996,
+  "kaggleTrainRows": 12830,
+  "kaggleTestRows": 3166,
+  "offerSamplesUsed": 48,
+  "vocabularySize": 5000,
+  "metrics": {
+    "logisticRegressionKaggleTest": {
+      "accuracy": 0.9684,
+      "precision": 0.5934,
+      "recall": 0.806,
+      "f1": 0.6835,
+      "confusionMatrix": [
+        [
+          2958,
+          74
+        ],
+        [
+          26,
+          108
+        ]
+      ]
+    },
+    "linearSvcKaggleTest": {
+      "accuracy": 0.9747,
+      "precision": 0.6849,
+      "recall": 0.7463,
+      "f1": 0.7143,
+      "confusionMatrix": [
+        [
+          2986,
+          46
+        ],
+        [
+          34,
+          100
+        ]
+      ]
+    },
+    "logisticRegressionOfferTest": {
+      "accuracy": 0.75,
+      "precision": 0.6667,
+      "recall": 1.0,
+      "f1": 0.8,
+      "confusionMatrix": [
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "parityCases": [
+    {
+      "text": "We are pleased to offer you Software Engineer Intern at Razorpay. Stipend INR 35,000/month. There is no registration fee or security deposit required.",
+      "matchedTokens": 24,
+      "expectedFraudProbability": 0.28551399080249174
+    },
+    {
+      "text": "Congratulations! Pay mandatory registration fee of INR 1500 via UPI and contact HR on WhatsApp to confirm your internship.",
+      "matchedTokens": 13,
+      "expectedFraudProbability": 0.9931730365628784
+    },
+    {
+      "text": "Offer Letter: Junior Developer at ABC Tech. Contact hr.abctech@gmail.com for onboarding.",
+      "matchedTokens": 11,
+      "expectedFraudProbability": 0.38584365784420904
+    },
+    {
+      "text": "zqxwvvv plmkonjibhuvgycftxdrzsa",
+      "matchedTokens": 0,
+      "expectedFraudProbability": 0.5
+    },
+    {
+      "text": "",
+      "matchedTokens": 0,
+      "expectedFraudProbability": 0.5
+    }
+  ]
+}
